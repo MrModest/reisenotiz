@@ -388,7 +388,7 @@ airport ([#103](https://github.com/MrModest/reisenotiz/issues/103)).
 [#39](https://github.com/MrModest/reisenotiz/issues/39),
 [#53](https://github.com/MrModest/reisenotiz/issues/53)
 
-**Header**: `←`, `Bed` icon, title **`Stay`** — the design's word, and the word `CONTEXT.md`'s own
+**Header**: `←`, `Bed` icon, title **`Stay`** — the design's word, and the word `GLOSSARY.md`'s own
 definition uses. `Accommodation` stays the type name in code
 ([#36](https://github.com/MrModest/reisenotiz/issues/36)). `actions` is the `···` with `Delete`.
 
