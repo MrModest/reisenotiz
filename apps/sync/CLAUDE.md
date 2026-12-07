@@ -2,7 +2,7 @@
 
 This file applies when working inside `apps/sync/`. Run all commands from this directory.
 
-Read `CONTEXT.md` in this directory for the vocabulary. The one rule that governs everything
+Read `GLOSSARY.md` in this directory for the vocabulary. The one rule that governs everything
 here: **this server holds no domain knowledge** — see `/docs/adr/0003-sync-server-holds-no-domain-knowledge.md`.
 
 ## Development Commands

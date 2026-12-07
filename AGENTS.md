@@ -17,7 +17,7 @@ pnpm workspace (`apps/*`) with two packages:
 
 ## Documentation Structure
 
-- **`CONTEXT-MAP.md`** → `apps/frontend/CONTEXT.md`, `apps/sync/CONTEXT.md` — the domain glossary. What the words mean. Read before naming anything.
+- **`GLOSSARY-MAP.md`** → `apps/frontend/GLOSSARY.md`, `apps/sync/GLOSSARY.md` — the domain glossary. What the words mean. Read before naming anything.
 - **`docs/adr/`** — system-wide decisions and why they were made. `apps/frontend/docs/adr/` holds frontend-only ones.
 - **`CLAUDE.md`** (here, and one per app) — how to work here: commands, tooling, conventions.
 - **`docs/agents/`** — configuration the engineering skills read. Not project documentation.
@@ -31,7 +31,7 @@ now Y", no deprecation banners, no version history — git holds that. When some
 rewrite the affected docs so they read as if the new state had always been true, and delete what
 no longer applies rather than marking it superseded. `docs/adr/` is the one exception: an ADR
 records why a decision was made, so it keeps its context. This applies to every `CLAUDE.md`,
-`CONTEXT.md` and doc under `docs/`.
+`GLOSSARY.md` and doc under `docs/`.
 
 For anything touching the Automerge store or sync, read the `automerge` skill first.
 
@@ -59,4 +59,4 @@ The five canonical triage roles, each label string equal to its name (`needs-tri
 
 ### Domain docs
 
-Multi-context: a root `CONTEXT-MAP.md` pointing at per-app `CONTEXT.md` files, with root and per-app `docs/adr/`. See `docs/agents/domain.md`.
+Multi-context: a root `GLOSSARY-MAP.md` pointing at per-app `GLOSSARY.md` files, with root and per-app `docs/adr/`. See `docs/agents/domain.md`.

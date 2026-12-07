@@ -1,9 +1,9 @@
-# Context Map
+# Glossary Map
 
 ## Contexts
 
-- [Travel Planning](./apps/frontend/CONTEXT.md): the trips, trip items and saved records a traveller works with
-- [Sync](./apps/sync/CONTEXT.md): relaying and storing document changes between a user's devices
+- [Travel Planning](./apps/frontend/GLOSSARY.md): the trips, trip items and saved records a traveller works with
+- [Sync](./apps/sync/GLOSSARY.md): relaying and storing document changes between a user's devices
 
 ## Relationships
 

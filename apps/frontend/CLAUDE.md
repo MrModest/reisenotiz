@@ -11,7 +11,7 @@ All paths in this document are relative to `apps/frontend/`. The `@/` alias poin
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 For what the domain words mean — Trip, Trip Item, Accommodation Site, Timeline Element — read
-`CONTEXT.md` in this directory. Use its vocabulary in names, tests and issue titles.
+`GLOSSARY.md` in this directory. Use its vocabulary in names, tests and issue titles.
 
 ## Development Commands
 
