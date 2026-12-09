@@ -20,7 +20,7 @@
     "better-sqlite3": "^12.9.0",
     "hono": "^4.13.16",
     "pg": "^8.20.0",
-    "ws": "^8.20.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
